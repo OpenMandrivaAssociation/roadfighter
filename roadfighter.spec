@@ -13,6 +13,7 @@ Patch0:		roadfighter-1.0.1269-Makefile.patch
 Patch1:		roadfighter-1.0.1269-sformat.patch
 Patch2:		roadfighter-1.0.1269-datapath.patch
 Patch3:		roadfighter-1.0.1269-desktop.patch
+BuildRequires:	make
 BuildRequires:	SDL_image-devel
 BuildRequires:	SDL_mixer-devel
 BuildRequires:	SDL_sound-devel
